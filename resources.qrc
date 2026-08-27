@@ -1,0 +1,7 @@
+<!DOCTYPE RCC><RCC version="1.0">
+<qresource prefix="/">
+    <file>images/green.png</file>
+    <file>images/yellow.png</file>
+    <file>images/red.png</file>
+</qresource>
+</RCC>
